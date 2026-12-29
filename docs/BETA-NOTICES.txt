@@ -1,0 +1,47 @@
+C3i Windows beta
+
+Developed by Martaigne as an independent MWO companion.
+Project and support links are available at https://github.com/martaigne/C3i
+This beta package does not grant an open-source licence to C3i or to any
+third-party artwork/data. No game archive or private chassis-role table is bundled.
+
+MechWarrior Online and BattleTech names remain associated with their owners.
+
+Microsoft.Windows.SDK.NET.dll / WinRT.Runtime.dll are produced by the installed
+Microsoft Windows SDK for .NET targeting pack. The source package is
+Microsoft.Windows.SDK.NET.Ref 10.0.26100.57, copyright Microsoft Corporation.
+Its package declares these reference links:
+  https://aka.ms/WinSDKProjectURL
+  https://aka.ms/WinSDKLicenseURL
+The installed .NET 10 Desktop Runtime is a separate prerequisite, not bundled.
+
+The optional bounded name fallback uses RapidOCR/Paddle PP-OCRv6 small (Apache
+2.0, model weights copyright Baidu/PaddleOCR rights holders), ONNX Runtime
+1.31.1 (MIT) and System.Numerics.Tensors. Full attributions, model provenance,
+licenses and runtime third-party notices are in reader/OCR-NOTICES.txt.
+The model is distributed unchanged; C3i implements recognition-only preprocessing
+and CTC decoding based on RapidOCR 3.10.0. No Python runtime is bundled.
+
+Velopack 1.2.161 (MIT)
+https://github.com/velopack/velopack/blob/92d6a1c91716729d449034df5c50307dcce39493/LICENSE
+
+Copyright © 2021 Caelan Sayler
+Copyright © 2024 Velopack Ltd.
+
+Permission is hereby granted,  free of charge,  to any person obtaining a
+copy of this software and associated documentation files (the "Software"),
+to deal in the Software without restriction, including without limitation
+the rights to  use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
